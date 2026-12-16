@@ -13,8 +13,8 @@ case $ARCH in
 esac
 
 echo "ARCH is $ARCH"
-curl -LO https://dl.influxdata.com/influxdb/releases/influxdb2-client-2.4.0-linux-${ARCH}.tar.gz
-tar xvzf influxdb2-client-2.4.0-linux-${ARCH}.tar.gz
-mv influxdb2-client-2.4.0-linux-${ARCH}/influx /usr/local/bin/
-rm -rf influxdb2-client-2.4.0-linux-${ARCH}
+curl -LO https://dl.influxdata.com/influxdb/releases/influxdb2-client-2.10.3-linux-${ARCH}.tar.gz
+tar xvzf influxdb2-client-2.10.3-linux-${ARCH}.tar.gz
+mv influxdb2-client-2.10.3-linux-${ARCH}/influx /usr/local/bin/
+rm -rf influxdb2-client-2.10.3-linux-${ARCH}
 chmod +x /usr/local/bin/influx
